@@ -51,12 +51,10 @@ Because every task runs on independent `millis()` timers instead of blocking `de
 ---
 
 ## Demo Preview
+[![Watch ESP32-S3 Birthday Display Demo on YouTube](https://img.youtube.com/vi/Uz3yYamQVFw/hqdefault.jpg)](https://youtube.com/shorts/Uz3yYamQVFw)
 
-> Upload a sharp frame (for example `images/demo_frame.jpg`, captured from your demo video where `"MAKE A WISH! ADITYA"`, the cake, bunting, and LEDs are clearly visible) to make this section render automatically on GitHub.
+**[Watch the 40-second demo on YouTube Shorts](https://youtube.com/shorts/Uz3yYamQVFw)**
 
-```text
-![ESP32-S3 Birthday Display Demo](images/demo_frame.jpg)
-```
 
 *A 40-second working hardware demonstration showing the animated TFT display, buzzer melody, and all 5 LED lighting modes is also shared on LinkedIn.*
 
@@ -193,3 +191,5 @@ Instead of blocking inside `delay()`, `loop()` polls three independent state mac
 2. **LED Sequencer (`updateLEDs()`):**
    - Steps every `100 ms` and automatically switches pattern mode every `4 s`.
 3. **Display Renderer
+
+<img width="959" height="539" alt="Screenshot 2026-12-12 222037" src="https://github.com/user-attachments/assets/4d731425-ef40-4382-aae5-1f7df0bf6cf5" />
